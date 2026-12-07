@@ -16,3 +16,20 @@ pre_release = true
         description = """
 Update all SBC repos to include Linux 7.3, and update all other dependencies including U-Boot to the latest version.
 """
+
+    [notes.newboards]
+        title = "New Boards"
+        description = """
+The following boards are now supported:
+
+* Pine64 SOQuartz (RK3566) on a Raspberry Pi CM4 carrier board: `soquartz-cm4` (sbc-rockchip)
+* Radxa ROCK Pi E (RK3328): `rockpi-e` (sbc-rockchip)
+* Outsight ALB2 (iWave iWG27M i.MX8QM SoM): `outsight-alb2` (new sbc-freescale repository)
+"""
+
+    [notes.rock64]
+        title = "Pine64 Rock64"
+        description = """
+The serial console kernel argument has been fixed to `console=ttyS2,1500000n8`
+(previously it was `ttyS2,115200n8` without the `console=` prefix, so it had no effect).
+"""

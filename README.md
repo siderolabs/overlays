@@ -48,10 +48,13 @@ The list of available overlays can be found in the [Overlays Catalog](#overlays-
 | turingrk1              | Turing Machines RK1             | [sbc-rockchip](https://github.com/siderolabs/sbc-rockchip)       |
 | rock5a                 | Radxa ROCK 5a                   | [sbc-rockchip](https://github.com/siderolabs/sbc-rockchip)       |
 | rock5b                 | Radxa ROCK 5B                   | [sbc-rockchip](https://github.com/siderolabs/sbc-rockchip)       |
+| soquartz-cm4           | Pine64 SOQuartz (CM4 carrier)   | [sbc-rockchip](https://github.com/siderolabs/sbc-rockchip)       |
+| rockpi-e               | Radxa ROCK Pi E                 | [sbc-rockchip](https://github.com/siderolabs/sbc-rockchip)       |
 | jetson_nano            | Jetson Nano                     | [sbc-jetson](https://github.com/siderolabs/sbc-jetson)           |
 | bananapi_m64           | BananaPi M64                    | [sbc-allwinner](https://github.com/siderolabs/sbc-allwinner)     |
 | libretech_all_h3_cc_h5 | LibreTech H3 CC H5              | [sbc-allwinner](https://github.com/siderolabs/sbc-allwinner)     |
 | pine64                 | Pine64 A64                      | [sbc-allwinner](https://github.com/siderolabs/sbc-allwinner)     |
+| outsight-alb2          | Outsight ALB2                   | [sbc-freescale](https://github.com/siderolabs/sbc-freescale)     |
 
 ## Building Overlays
 
