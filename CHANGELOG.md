@@ -1,3 +1,71 @@
+## [overlays 1.15.0-rc.0](https://github.com/siderolabs/overlays/releases/tag/v1.15.0-rc.0) (2026-12-09)
+
+Welcome to the v1.15.0-rc.0 release of overlays!  
+*This is a pre-release of overlays*
+
+
+
+Please try out the release binaries and report any issues at
+https://github.com/siderolabs/overlays/issues.
+
+### Linux 7.3
+
+Update all SBC repos to include Linux 7.3, and update all other dependencies including U-Boot to the latest version.
+
+
+### New Boards
+
+The following boards are now supported:
+
+* Pine64 SOQuartz (RK3566) on a Raspberry Pi CM4 carrier board: `soquartz-cm4` (sbc-rockchip)
+* Radxa ROCK Pi E (RK3328): `rockpi-e` (sbc-rockchip)
+* Outsight ALB2 (iWave iWG27M i.MX8QM SoM): `outsight-alb2` (new sbc-freescale repository)
+
+
+### Pine64 Rock64
+
+The serial console kernel argument has been fixed to `console=ttyS2,1500000n8`
+(previously it was `ttyS2,115200n8` without the `console=` prefix, so it had no effect).
+
+
+### Contributors
+
+* Andrey Smirnov
+* Maja Bojarska
+* Mateusz Urbanek
+
+### Changes
+<details><summary>11 commits</summary>
+<p>
+
+* [`ecd8bbf`](https://github.com/siderolabs/overlays/commit/ecd8bbf1d426ed218affa7b49b2128f04ad85934) feat: add new Rockchip and Freescale SBCs
+* [`1090377`](https://github.com/siderolabs/overlays/commit/1090377e49b4f38f77c1caa27fcfdaafa1118d2c) release(v1.15.0-beta.1): prepare release
+* [`b9835c9`](https://github.com/siderolabs/overlays/commit/b9835c922c95ac174a89b03de0a28f991423ad62) release(v1.15.0-beta.0): prepare release
+* [`e420129`](https://github.com/siderolabs/overlays/commit/e4201298ed3ecf2e4b47376b37470353ed37c279) feat: update all SBC overlays
+* [`03f9497`](https://github.com/siderolabs/overlays/commit/03f94976f86d2a3f9a255bbc5ffc79e50c40225a) release(v1.15.0-alpha.2): prepare release
+* [`2029fde`](https://github.com/siderolabs/overlays/commit/2029fde0bc705c2f64743579bf5d0701f4cfdd38) release(v1.15.0-alpha.1): prepare release
+* [`45e766a`](https://github.com/siderolabs/overlays/commit/45e766a37993b2c32c45c5e39a31601016300f37) chore: run rekres
+* [`a9e5b1d`](https://github.com/siderolabs/overlays/commit/a9e5b1db8826657057a2d342a2aba352c678c7dd) feat: update SBC RaspberryPi to v0.2.2
+* [`1479a39`](https://github.com/siderolabs/overlays/commit/1479a39dabb937053deece158209445d192a2f0c) chore: rekres
+* [`4f5d145`](https://github.com/siderolabs/overlays/commit/4f5d145e007c17e9d809e306f55eef7451de49c5) chore: update bldr to 0.6.3
+* [`fc7cbd2`](https://github.com/siderolabs/overlays/commit/fc7cbd2a7a944bc302d24fe72f90db5c96fd68d9) release(v1.15.0-alpha.0): prepare release
+</p>
+</details>
+
+### Changes since v1.15.0-beta.1
+<details><summary>1 commit</summary>
+<p>
+
+* [`ecd8bbf`](https://github.com/siderolabs/overlays/commit/ecd8bbf1d426ed218affa7b49b2128f04ad85934) feat: add new Rockchip and Freescale SBCs
+</p>
+</details>
+
+### Dependency Changes
+
+This release has no dependency changes
+
+Previous release can be found at [v1.14.0](https://github.com/siderolabs/overlays/releases/tag/v1.14.0)
+
 ## [overlays 1.15.0-beta.1](https://github.com/siderolabs/overlays/releases/tag/v1.15.0-beta.1) (2026-11-26)
 
 Welcome to the v1.15.0-beta.1 release of overlays!  
