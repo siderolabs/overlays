@@ -1,3 +1,31 @@
+## [overlays 1.16.0-alpha.0](https://github.com/siderolabs/overlays/releases/tag/v1.16.0-alpha.0) (2026-12-24)
+
+Welcome to the v1.16.0-alpha.0 release of overlays!  
+*This is a pre-release of overlays*
+
+
+
+Please try out the release binaries and report any issues at
+https://github.com/siderolabs/overlays/issues.
+
+### Contributors
+
+* Andrey Smirnov
+
+### Changes
+<details><summary>1 commit</summary>
+<p>
+
+* [`98c7df5`](https://github.com/siderolabs/overlays/commit/98c7df54ecd4ea7394966fb2d2dd75f504d6387d) feat: update rpi to 0.3.1
+</p>
+</details>
+
+### Dependency Changes
+
+This release has no dependency changes
+
+Previous release can be found at [v1.15.0](https://github.com/siderolabs/overlays/releases/tag/v1.15.0)
+
 ## [overlays 1.15.0-beta.1](https://github.com/siderolabs/overlays/releases/tag/v1.15.0-beta.1) (2026-11-26)
 
 Welcome to the v1.15.0-beta.1 release of overlays!  
